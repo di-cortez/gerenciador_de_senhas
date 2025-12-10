@@ -1,0 +1,74 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+--- Dependências (NUNCA enviar para o Git) ---
+
+node_modules/
+*/node_modules/
+package-lock.json
+
+(Nota: package-lock.json geralmente DEVE ser enviado, mas se der conflito entre OS, alguns preferem ignorar.
+
+O padrão correto é enviar, então vou remover desta lista de ignore e deixar apenas node_modules)
+
+--- Frontend (Build e Arquivos Temporários) ---
+
+frontend/dist/
+frontend/build/
+frontend/.eslintcache
+frontend/*.local
+
+--- Backend (Dados e Logs) ---
+
+Ignorar os arquivos JSON para não vazar suas senhas e usuários no GitHub
+
+backend/db/*.json
+
+Logs de erro do Node
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+--- Configurações de Ambiente (Segurança) ---
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+--- Arquivos de Sistema Operacional ---
+
+.DS_Store
+Thumbs.db
+
+--- IDEs (VS Code, etc) ---
+
+.vscode/
+.idea/

@@ -1,0 +1,96 @@
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 400%; */
+    min-height: 100vh;
+    background: linear-gradient(180deg, #272e4e 0%, #273825 100%);
+}
+
+.card {
+    background: #122055;
+    margin: 10rem;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px 20px rgba(239, 236, 103, 0.907);
+    width: 30%;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 2.8rem;
+    color: #ffffffde;
+    align-self: center;
+    font-family: 'Londrina Shadow', cursive;
+    font-weight: 400;
+    font-size: 330%;
+}
+
+.inputGroup {
+    margin-bottom: 1rem;
+    text-align: center;
+    align-items: center;
+
+}
+
+.inputGroup label {
+    display: block;
+    margin-bottom: 0.91rem;
+    font-size: 0.82rem;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.button {
+    width: 60%;
+    padding: 12px;
+    background-color: #8f872f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #d0c445;
+}
+
+.toggleText {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
+
+.link {
+    color: #a9ab61;
+    font-weight: bold;
+    cursor: crosshair;
+}
+
+.link:hover {
+    color: #817f9d;
+}
+
+.error {
+    background-color: #ff5252;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: 1px solid #ff0000;
+    animation: shake 0.3s ease-in-out;
+}

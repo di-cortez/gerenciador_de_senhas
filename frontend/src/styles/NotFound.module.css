@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container p {
+    margin-top: 7%;
+    margin-bottom: 3%;
+    font-size: 500%;
+    color: #ffffff;
+}
+
+.container img {
+    height: 50%;
+    width: 50%;
+    margin-bottom: 2%;
+}
+
+.telaLogin {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.telaLogin:hover {
+    color: #55d9eb;
+    text-decoration: underline;
+}

@@ -1,0 +1,277 @@
+.container {
+    width: 95%;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 200%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+}
+
+.headerActions {
+    display: flex;
+    gap: 10px;
+}
+
+.actionBtn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/*----------------*/
+.editAccountBtn {
+    background-color: #3b4d20;
+    color: white;
+}
+.editAccountBtn:hover {
+    background-color: #70933c;
+}
+/*----------------*/
+.deleteAccountBtn {
+    background-color: #850a0a;
+    color: white;
+}
+.deleteAccountBtn:hover { 
+    background-color: #dc2626;
+}
+/*----------------*/
+.logoutBtn {
+    background-color: #415673;
+    color: white;
+}
+.logoutBtn:hover {
+    background-color: #7da5dc;
+}
+/*----------------*/
+
+.criaSenha {
+    display: flex;
+    padding: 1%;
+    justify-content: space-between;
+}
+
+/* FORMULARIO DE SENHAS */
+.formCard {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    width: 30%;
+    margin-left: 25%;
+    text-align: center;
+}
+
+.formGrid {
+    display: grid;
+    width: 100%;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 150%;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.editPass {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0 10%;
+    gap: 10%;
+}
+
+.saveBtn {
+    width: 40%;
+    padding: 10px;
+    background-color: rgb(113, 118, 40);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.saveBtn:hover {
+    background-color: #acaf3e;
+}
+
+.cancelaEdicao {
+    width: 40%;
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    background-color: #850a0a;
+}
+
+.cancelaEdicao:hover {
+    background-color: #dc2626;
+}
+
+/* lista de senhas */
+.listContainer {
+    display: flex;
+    gap: 1rem;
+    justify-content: left;
+    margin: auto auto;
+    flex-wrap: wrap;
+}
+
+.listaSenhas {
+    color: #ffffff;
+    text-align: center;
+}
+
+.passwordItem {
+    background: rgb(41, 76, 98);
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.itemDetails h3 {
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.itemDetails p {
+    color: #ffffff;
+    margin: 10% 0;
+    text-align: center;
+}
+
+.itemActions button {
+    margin-left: 0.5rem;
+    padding: 6px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.editBtn {
+    background-color: #3b4d20;
+    color: white;
+}
+
+.editBtn:hover {
+    background-color: #70933c;
+}
+
+
+.deleteBtn {
+    background-color: #850a0a;
+    color: white;
+}
+
+.deleteBtn:hover {
+    background-color: #dc2626;
+}
+
+/*------------------------------------*/
+/*EDIÇÃO CONTA USUÁRIO*/
+.modalOverlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    background: rgba(29, 114, 73, 0.333);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    align-items: center;
+    text-align: center;
+}
+
+.modalContent h3 {
+    margin-bottom: 1.5rem;
+    font-size: 170%;
+    color: #1f2937;
+}
+
+.modalContent h4 {
+    font-size: 80%;
+    color: #666;
+    text-align: center;
+}
+
+.modalContent label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+    font-size: 80%;
+    color: #4b634f;
+}
+
+.modalButtons {
+    display: flex;
+    gap: 10px;
+    margin-top: 1.5rem;
+}
+
+.confirmBtn {
+    flex: 1;
+    padding: 10px;
+    background-color: #475424;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.confirmBtn:hover {
+    background-color: #697c34;
+}
+
+.cancelBtn {
+    flex: 1;
+    padding: 10px;
+    background-color: #740915;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.cancelBtn:hover {
+    background-color: #9a0c1d;
+}
